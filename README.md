@@ -35,4 +35,6 @@ Aurelle is a creative web design project exploring the intersection of luxury je
 
 ---
 
-**🌐 Live Website:** https://aaryawaghmare.github.io/aurelle/# Aurelle
+**🌐 Live Website:** ---
+
+**🌐 Live Website:** [Visit Aurelle](https://aaryawaghmare.github.io/Aurelle/)
